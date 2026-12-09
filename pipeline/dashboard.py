@@ -456,7 +456,7 @@ def make_gldas_contribution_figure(df: pd.DataFrame, strings: dict) -> go.Figure
         vertical_spacing=0.15,
         subplot_titles=(
             "TWSA vs GWSA vs GLDAS (mm)",
-            f"Variability σ (mm) — GLDAS = {pct_gldas:.0f}% of TWSA",
+            f"Variability σ (mm) · GLDAS = {pct_gldas:.0f}% of TWSA",
         ),
     )
 
@@ -811,7 +811,7 @@ def compute_trend_table(df: pd.DataFrame) -> dict:
         "ols_pvalue": "< 0.001" if ols["pvalue"] < 0.001 else f"{ols['pvalue']:.3f}",
         "ols_slope_km3": f"{mm_to_km3(ols['slope_mm_yr'], area_m2):+.2f}",
         "sen_slope_mm": f"{mk_sen['sen_slope_mm_yr']:+.2f}",
-        "sen_ci": "\u2014",
+        "sen_ci": "n/a",
         "sen_pvalue": "< 0.001" if mk_sen["mk_pvalue"] < 0.001 else f"{mk_sen['mk_pvalue']:.3f}",
         "sen_slope_km3": f"{mm_to_km3(mk_sen['sen_slope_mm_yr'], area_m2):+.2f}",
     }

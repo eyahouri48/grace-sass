@@ -315,8 +315,8 @@
 <div class="disclaimer-banner">
     <div class="disclaimer-icon">&#9888;</div>
     <div class="disclaimer-content">
-        <span class="lang-en"><strong>{{ strings_en.proxy_warning_title }}</strong> &mdash; {{ strings_en.proxy_warning_text }}</span>
-        <span class="lang-fr"><strong>{{ strings_fr.proxy_warning_title }}</strong> &mdash; {{ strings_fr.proxy_warning_text }}</span>
+        <span class="lang-en"><strong>{{ strings_en.proxy_warning_title }}</strong>: {{ strings_en.proxy_warning_text }}</span>
+        <span class="lang-fr"><strong>{{ strings_fr.proxy_warning_title }}</strong> : {{ strings_fr.proxy_warning_text }}</span>
     </div>
 </div>
 
@@ -341,8 +341,8 @@
                 </svg>
             </div>
             <span class="kpi-subtext">
-                <span class="lang-en">{{ strings_en.kpi_trend_rate_unit }} &mdash; <span class="tt">Sen's slope<span class="tt-text">{{ strings_en.tooltip_mk }}</span></span></span>
-                <span class="lang-fr">{{ strings_fr.kpi_trend_rate_unit }} &mdash; <span class="tt">Pente de Sen<span class="tt-text">{{ strings_fr.tooltip_mk }}</span></span></span>
+                <span class="lang-en">{{ strings_en.kpi_trend_rate_unit }} &middot; <span class="tt">Sen's slope<span class="tt-text">{{ strings_en.tooltip_mk }}</span></span></span>
+                <span class="lang-fr">{{ strings_fr.kpi_trend_rate_unit }} &middot; <span class="tt">Pente de Sen<span class="tt-text">{{ strings_fr.tooltip_mk }}</span></span></span>
             </span>
             <div class="kpi-interp {{ kpi_interp_key }}">
                 <span class="lang-en">{{ strings_en["kpi_interpretation_" + kpi_interp_key] }}</span>
@@ -360,8 +360,8 @@
                 <span class="kpi-value text-purple">{{ kpi_trend_vol }}</span>
             </div>
             <span class="kpi-subtext">
-                <span class="lang-en">{{ strings_en.kpi_trend_vol_unit }} &mdash; over ~{{ area_km2 }} km&sup2;</span>
-                <span class="lang-fr">{{ strings_fr.kpi_trend_vol_unit }} &mdash; sur ~{{ area_km2 }} km&sup2;</span>
+                <span class="lang-en">{{ strings_en.kpi_trend_vol_unit }} &middot; over ~{{ area_km2 }} km&sup2;</span>
+                <span class="lang-fr">{{ strings_fr.kpi_trend_vol_unit }} &middot; sur ~{{ area_km2 }} km&sup2;</span>
             </span>
             <div class="kpi-delta">
                 <span class="lang-en">{{ kpi_delta_month }} mm {{ strings_en.kpi_vs_prev_month }}</span>
@@ -566,8 +566,8 @@
                             <span class="lang-fr"><strong>{{ strings_fr.decision_depletion_dss }}.</strong> Le SASS a perdu environ {{ dss_last_anomaly }} mm de hauteur d&rsquo;eau &eacute;quivalente depuis la p&eacute;riode de r&eacute;f&eacute;rence 2004&ndash;2009. Au rythme observ&eacute; de ~{{ dss_trend_rate }} mm/an, le d&eacute;ficit d&eacute;passe l&rsquo;&eacute;cart net pr&eacute;l&egrave;vements-recharge estim&eacute; par l&rsquo;OSS (~1&ndash;2 km&sup3;/an), sugg&eacute;rant une pression croissante sur la ressource.</span>
                         </p>
                         <p class="dss-paragraph">
-                            <span class="lang-en"><strong>{{ strings_en.decision_forecast_dss }}.</strong> The 24-month forecast, validated by rolling-origin cross-validation (MAE &asymp; {{ dss_mae }} mm), projects continued decline. Beyond 24 months, projections are scenario extrapolations &mdash; not validated forecasts.</span>
-                            <span class="lang-fr"><strong>{{ strings_fr.decision_forecast_dss }}.</strong> La pr&eacute;vision &agrave; 24 mois, valid&eacute;e par validation crois&eacute;e &agrave; origine glissante (MAE &asymp; {{ dss_mae }} mm), projette la poursuite du d&eacute;clin. Au-del&agrave; de 24 mois, les projections sont des extrapolations de sc&eacute;narios &mdash; pas des pr&eacute;visions valid&eacute;es.</span>
+                            <span class="lang-en"><strong>{{ strings_en.decision_forecast_dss }}.</strong> The 24-month forecast, validated by rolling-origin cross-validation (MAE &asymp; {{ dss_mae }} mm), projects continued decline. Beyond 24 months, projections are scenario extrapolations, not validated forecasts.</span>
+                            <span class="lang-fr"><strong>{{ strings_fr.decision_forecast_dss }}.</strong> La pr&eacute;vision &agrave; 24 mois, valid&eacute;e par validation crois&eacute;e &agrave; origine glissante (MAE &asymp; {{ dss_mae }} mm), projette la poursuite du d&eacute;clin. Au-del&agrave; de 24 mois, les projections sont des extrapolations de sc&eacute;narios, pas des pr&eacute;visions valid&eacute;es.</span>
                         </p>
                         <p class="dss-paragraph">
                             <span class="lang-en"><strong>{{ strings_en.decision_fossil_dss }}.</strong> {{ strings_en.decision_fossil_dss_text }}</span>
